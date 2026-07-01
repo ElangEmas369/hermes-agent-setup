@@ -1,0 +1,15 @@
+#!/bin/bash
+echo "🦅 Hermes Agent Setup"
+echo "===================="
+echo ""
+echo "1. Install dependencies..."
+pip install -r requirements.txt 2>/dev/null || echo "Skip pip"
+echo ""
+echo "2. Copy config..."
+cp -n .env.example .env 2>/dev/null
+echo ""
+echo "3. Done! Edit .env lalu: hermes start"
+echo ""
+echo "Providers gratis:"
+echo "  NVIDIA NIM: build.nvidia.com"
+echo "  Venice AI: venice.ai/chat?ref=7kmLD9"
